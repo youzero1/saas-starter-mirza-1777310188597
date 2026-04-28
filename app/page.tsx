@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Briefcase, PlusCircle, Search, Users, Zap } from 'lucide-react';
+import { Users, PlusCircle, Search, Zap, Edit3 } from 'lucide-react';
 
 export default function HomePage() {
   return (
@@ -9,23 +9,23 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-2">
-              <Briefcase className="w-7 h-7 text-brand-600" />
-              <span className="text-xl font-bold text-gray-900">JobBoard</span>
+              <Users className="w-7 h-7 text-brand-600" />
+              <span className="text-xl font-bold text-gray-900">PeopleDirectory</span>
             </div>
             <nav className="hidden sm:flex items-center gap-6">
-              <Link href="/jobs" className="text-gray-600 hover:text-brand-600 font-medium transition-colors">
-                Browse Jobs
+              <Link href="/directory" className="text-gray-600 hover:text-brand-600 font-medium transition-colors">
+                Browse Directory
               </Link>
-              <Link href="/post" className="btn-primary text-sm py-2 px-4">
-                Post a Job
+              <Link href="/directory/new" className="btn-primary text-sm py-2 px-4">
+                Add Person
               </Link>
             </nav>
             <div className="sm:hidden flex items-center gap-3">
-              <Link href="/jobs" className="text-gray-600 hover:text-brand-600 font-medium text-sm">
+              <Link href="/directory" className="text-gray-600 hover:text-brand-600 font-medium text-sm">
                 Browse
               </Link>
-              <Link href="/post" className="btn-primary text-sm py-2 px-3">
-                Post
+              <Link href="/directory/new" className="btn-primary text-sm py-2 px-3">
+                Add
               </Link>
             </div>
           </div>
@@ -37,23 +37,23 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 bg-brand-100 text-brand-700 text-sm font-medium px-4 py-1.5 rounded-full mb-6">
             <Zap className="w-4 h-4" />
-            Free to post. Free to browse.
+            Free to use. Open to all.
           </div>
           <h1 className="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-            Find your next{' '}
-            <span className="text-brand-600">great opportunity</span>
+            The open{' '}
+            <span className="text-brand-600">people directory</span>
           </h1>
           <p className="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
-            A simple, open job board. Browse hundreds of listings or post your own job in minutes — no account required.
+            A simple, open directory of people. Browse all listings, add yourself, or update any entry — no account required.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/jobs" className="btn-primary text-lg py-4 px-8">
+            <Link href="/directory" className="btn-primary text-lg py-4 px-8">
               <Search className="w-5 h-5 mr-2" />
-              Browse Jobs
+              Browse Directory
             </Link>
-            <Link href="/post" className="btn-secondary text-lg py-4 px-8">
+            <Link href="/directory/new" className="btn-secondary text-lg py-4 px-8">
               <PlusCircle className="w-5 h-5 mr-2" />
-              Post a Job
+              Add a Person
             </Link>
           </div>
         </div>
@@ -67,21 +67,21 @@ export default function HomePage() {
               <Search className="w-7 h-7 text-brand-600" />
             </div>
             <h3 className="text-lg font-bold text-gray-900 mb-2">Easy Discovery</h3>
-            <p className="text-gray-600 text-sm">Search and filter by role, location, or employment type to find the right fit fast.</p>
+            <p className="text-gray-600 text-sm">Search and filter by name or title to find the right person fast.</p>
           </div>
           <div className="text-center p-6">
             <div className="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mx-auto mb-4">
               <PlusCircle className="w-7 h-7 text-brand-600" />
             </div>
-            <h3 className="text-lg font-bold text-gray-900 mb-2">Instant Posting</h3>
-            <p className="text-gray-600 text-sm">Fill out a simple form and your job listing goes live immediately — no approval wait.</p>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Instant Adding</h3>
+            <p className="text-gray-600 text-sm">Fill out a simple form and the listing appears immediately — no approval wait.</p>
           </div>
           <div className="text-center p-6">
             <div className="w-14 h-14 bg-brand-100 rounded-xl flex items-center justify-center mx-auto mb-4">
-              <Users className="w-7 h-7 text-brand-600" />
+              <Edit3 className="w-7 h-7 text-brand-600" />
             </div>
-            <h3 className="text-lg font-bold text-gray-900 mb-2">Open & Free</h3>
-            <p className="text-gray-600 text-sm">No account, no fees. Anyone can post a job or apply — keeping the barrier to entry zero.</p>
+            <h3 className="text-lg font-bold text-gray-900 mb-2">Fully Open</h3>
+            <p className="text-gray-600 text-sm">No account, no fees. Anyone can create, edit, or remove any listing.</p>
           </div>
         </div>
       </section>
@@ -89,11 +89,11 @@ export default function HomePage() {
       {/* CTA */}
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto bg-brand-600 rounded-2xl p-10 text-center text-white">
-          <h2 className="text-3xl font-bold mb-3">Ready to hire?</h2>
-          <p className="text-brand-200 mb-6 text-lg">Post your job listing for free and start receiving applications today.</p>
-          <Link href="/post" className="inline-flex items-center gap-2 bg-white text-brand-700 font-bold py-3 px-8 rounded-lg hover:bg-brand-50 transition-colors">
+          <h2 className="text-3xl font-bold mb-3">Ready to get started?</h2>
+          <p className="text-brand-200 mb-6 text-lg">Add yourself or someone you know to the directory today — it's free.</p>
+          <Link href="/directory/new" className="inline-flex items-center gap-2 bg-white text-brand-700 font-bold py-3 px-8 rounded-lg hover:bg-brand-50 transition-colors">
             <PlusCircle className="w-5 h-5" />
-            Post a Job — It's Free
+            Add a Person — It's Free
           </Link>
         </div>
       </section>
@@ -102,13 +102,13 @@ export default function HomePage() {
       <footer className="border-t border-gray-200 bg-white py-8 px-4">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2 text-gray-600">
-            <Briefcase className="w-5 h-5 text-brand-600" />
-            <span className="font-semibold">JobBoard</span>
+            <Users className="w-5 h-5 text-brand-600" />
+            <span className="font-semibold">PeopleDirectory</span>
             <span className="text-sm text-gray-400">© {new Date().getFullYear()}</span>
           </div>
           <div className="flex items-center gap-6 text-sm text-gray-500">
-            <Link href="/jobs" className="hover:text-brand-600 transition-colors">Browse Jobs</Link>
-            <Link href="/post" className="hover:text-brand-600 transition-colors">Post a Job</Link>
+            <Link href="/directory" className="hover:text-brand-600 transition-colors">Browse Directory</Link>
+            <Link href="/directory/new" className="hover:text-brand-600 transition-colors">Add a Person</Link>
           </div>
         </div>
       </footer>
